@@ -304,6 +304,76 @@ for s in STATS:
     if "dummy" in s: un.append("scoreboard objectives remove " + s["dummy"])
 write("function/gen/uninstall.mcfunction", "\n".join(un) + "\n")
 
+# --- Menú: una sola pantalla, ordenada de más a menos relevante -----------------------------------
+# El diálogo es una cuadrícula de COLS columnas: solo admite botones, no texto entre ellos. Cada sección
+# empieza en su propia fila con el título en la columna del medio y líneas de guiones a los lados, y su última fila se rellena con botones
+# vacíos para que la siguiente arranque al principio de una fila. Títulos y vacíos vuelven a abrir este mismo
+# menú (show_dialog, lo hace el cliente al instante): un botón sin acción dejaría al cliente en
+# "esperando respuesta" por el after_action wait_for_response.
+COLS = 3
+# Primera sección: lo que más se mira. Son las mismas stats de su categoría (mismo botón).
+DESTACADAS = ["play_time", "deaths", "mob_kills", "dist_total", "advancements", "diamond", "player_kills", "streak"]
+# Categorías de más a menos relevante. "Logros" no tiene sección: su única stat ya está en Destacadas.
+CAT_ORDER = ["Combate", "Menas", "Minería", "Movimiento", "Muertes", "Tiempo", "Tala", "Agricultura", "Objetos", "Social"]
+# Dentro de cada categoría, estas van primero (en este orden); las demás siguen en el orden de STATS.
+FIRST = {
+    "Combate": ["mob_kills", "player_kills", "kd_pvp", "kd_mobs", "dmg_dealt", "dmg_taken", "dmg_shield",
+                "k_dragon", "k_wither", "k_warden"],
+    "Movimiento": ["dist_total", "dist_sprint", "dist_walk", "dist_aviate", "jumps", "dist_swim", "dist_boat",
+                   "dist_horse", "dist_minecart"],
+    "Muertes": ["deaths", "streak", "by_player"],
+    "Tiempo": ["play_time", "since_rest", "sleep"],
+    "Objetos": ["totems", "gapples", "pearls", "rockets", "tnt"],
+    "Social": ["xp_level", "trades", "enchant", "raids"],
+}
+# Al final de su categoría: lo que casi no se mira
+LAST = {"Movimiento": ["dist_fly"], "Tiempo": ["leave"], "Social": ["drops"]}
+assert set(CAT_ORDER) | {"Logros"} == set(CATS), "falta una categoría en CAT_ORDER"
+
+by_id = {d["id"]: d for d in db}
+
+
+NOOP = {"type": "minecraft:show_dialog", "dialog": "statscraft:menu"}
+LINE = 12  # guiones de cada lado del título (el botón mide 150 px)
+
+
+def header(text, col):
+    return {"label": {"text": "─ %s ─" % text.upper(), "color": col, "bold": True}, "action": NOOP}
+
+
+def blank():
+    return {"label": {"text": ""}, "action": NOOP}
+
+
+def line(col):
+    # A los lados del título: una línea de guiones del color de la categoría
+    return {"label": {"text": "─" * LINE, "color": col}, "action": NOOP}
+
+
+def section(title, col, buttons):
+    # Fila del título: línea, título, línea (centrado con 3 columnas)
+    side = (COLS - 1) // 2
+    out = [line(col)] * side + [header(title, col)] + [line(col)] * (COLS - 1 - side) + buttons
+    return out + [blank()] * (-len(out) % COLS)
+
+
+def cat_buttons(cat):
+    ids = [d["id"] for d in db if d["c"] == cat]
+    first = [i for i in FIRST.get(cat, []) if i in ids]
+    last = [i for i in LAST.get(cat, []) if i in ids]
+    rest = [i for i in ids if i not in first and i not in last]
+    return [by_id[i]["b"] for i in first + rest + last]
+
+
+# El primer botón son los hitos secretos de Secret-Milestones. Sin ese datapack avisa que falta (error de admin).
+hitos_btn = {"label": {"text": "★ Hitos Secretos", "color": "#FF5555"},
+             "tooltip": {"text": "Los hitos secretos que reveló el admin: cuánto llevas y el ranking", "color": "gray"},
+             "action": {"type": "minecraft:run_command", "command": "trigger statscraft set 2"}}
+actions = section("Destacadas", "gold", [hitos_btn] + [by_id[i]["b"] for i in DESTACADAS])
+for cat in CAT_ORDER:
+    actions += section(cat, CATS[cat]["col"], cat_buttons(cat))
+assert all(any(a is d["b"] for a in actions) for d in db), "alguna stat quedó fuera del menú"
+
 menu = {
     "type": "minecraft:multi_action",
     "title": {"text": "StatsCraft", "color": "gold", "bold": True},
@@ -313,17 +383,13 @@ menu = {
         {"text": "Toca una estadística", "color": "white"},
         {"text": " para ver el top. ", "color": "gray"},
         {"text": "Esc", "color": "yellow"}, {"text": " para salir.", "color": "gray"}]},
-    "columns": 3,
+    "columns": COLS,
     "pause": False,
     # Espera a que el servidor mande el ranking en vez de cerrar el diálogo.
     # Si se cerrara, se volvería al menú de pausa y en un solo jugador el juego
     # se pausa: el /trigger no se procesa hasta que quitas la pausa.
     "after_action": "wait_for_response",
-    # Primer botón: los hitos secretos de Secret-Milestones. Sin ese datapack avisa que falta (error de admin).
-    "actions": [{"label": {"text": "★ Hitos Secretos", "color": "#FF5555"},
-                 "tooltip": {"text": "Los hitos secretos que reveló el admin: cuánto llevas y el ranking", "color": "gray"},
-                 "action": {"type": "minecraft:run_command", "command": "trigger statscraft set 2"}}]
-               + [d["b"] for d in db],
+    "actions": actions,
     # Sin botón "Cerrar": con wait_for_response ese botón deja al cliente unos
     # segundos en "esperando respuesta". Esc cierra directo, sin esperar.
 }

@@ -41,6 +41,37 @@
  "actions": [
   {
    "label": {
+    "text": "────────────",
+    "color": "gold"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "─ DESTACADAS ─",
+    "color": "gold",
+    "bold": true
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "gold"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
     "text": "★ Hitos Secretos",
     "color": "#FF5555"
    },
@@ -51,6 +82,62 @@
    "action": {
     "type": "minecraft:run_command",
     "command": "trigger statscraft set 2"
+   }
+  },
+  {
+   "label": {
+    "text": "Tiempo Jugado",
+    "color": "light_purple"
+   },
+   "tooltip": {
+    "text": "Tiempo · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 213"
+   }
+  },
+  {
+   "label": {
+    "text": "Muertes",
+    "color": "dark_red"
+   },
+   "tooltip": {
+    "text": "Muertes · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 187"
+   }
+  },
+  {
+   "label": {
+    "text": "Mobs Asesinados",
+    "color": "red"
+   },
+   "tooltip": {
+    "text": "Combate · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 156"
+   }
+  },
+  {
+   "label": {
+    "text": "Distancia Total",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 195"
    }
   },
   {
@@ -69,104 +156,6 @@
   },
   {
    "label": {
-    "text": "Menas Totales",
-    "color": "aqua"
-   },
-   "tooltip": {
-    "text": "Menas · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 102"
-   }
-  },
-  {
-   "label": {
-    "text": "Menas de Carbón",
-    "color": "aqua"
-   },
-   "tooltip": {
-    "text": "Menas · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 103"
-   }
-  },
-  {
-   "label": {
-    "text": "Menas de Hierro",
-    "color": "aqua"
-   },
-   "tooltip": {
-    "text": "Menas · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 104"
-   }
-  },
-  {
-   "label": {
-    "text": "Menas de Cobre",
-    "color": "aqua"
-   },
-   "tooltip": {
-    "text": "Menas · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 105"
-   }
-  },
-  {
-   "label": {
-    "text": "Menas de Oro",
-    "color": "aqua"
-   },
-   "tooltip": {
-    "text": "Menas · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 106"
-   }
-  },
-  {
-   "label": {
-    "text": "Menas de Redstone",
-    "color": "aqua"
-   },
-   "tooltip": {
-    "text": "Menas · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 107"
-   }
-  },
-  {
-   "label": {
-    "text": "Menas de Lapislázuli",
-    "color": "aqua"
-   },
-   "tooltip": {
-    "text": "Menas · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 108"
-   }
-  },
-  {
-   "label": {
     "text": "Menas de Diamante",
     "color": "aqua"
    },
@@ -181,646 +170,61 @@
   },
   {
    "label": {
-    "text": "Menas de Esmeralda",
-    "color": "aqua"
+    "text": "Jugadores Asesinados",
+    "color": "red"
    },
    "tooltip": {
-    "text": "Menas · ver ranking",
+    "text": "Combate · ver ranking",
     "color": "gray"
    },
    "action": {
     "type": "minecraft:run_command",
-    "command": "trigger statscraft set 110"
+    "command": "trigger statscraft set 157"
    }
   },
   {
    "label": {
-    "text": "Cuarzo del Nether",
-    "color": "aqua"
+    "text": "Racha sin Morir",
+    "color": "dark_red"
    },
    "tooltip": {
-    "text": "Menas · ver ranking",
+    "text": "Muertes · ver ranking",
     "color": "gray"
    },
    "action": {
     "type": "minecraft:run_command",
-    "command": "trigger statscraft set 111"
+    "command": "trigger statscraft set 188"
    }
   },
   {
    "label": {
-    "text": "Escombros Ancestrales",
-    "color": "aqua"
-   },
-   "tooltip": {
-    "text": "Menas · ver ranking",
-    "color": "gray"
+    "text": "────────────",
+    "color": "red"
    },
    "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 112"
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
    }
   },
   {
    "label": {
-    "text": "Minería de Piedra",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
+    "text": "─ COMBATE ─",
+    "color": "red",
+    "bold": true
    },
    "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 113"
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
    }
   },
   {
    "label": {
-    "text": "Minería de Pizarra",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
+    "text": "────────────",
+    "color": "red"
    },
    "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 114"
-   }
-  },
-  {
-   "label": {
-    "text": "Granito/Diorita/Andesita",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 115"
-   }
-  },
-  {
-   "label": {
-    "text": "Minería de Toba",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 116"
-   }
-  },
-  {
-   "label": {
-    "text": "Minería de Netherrack",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 117"
-   }
-  },
-  {
-   "label": {
-    "text": "Minería de Piedra del End",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 118"
-   }
-  },
-  {
-   "label": {
-    "text": "Minería de Obsidiana",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 119"
-   }
-  },
-  {
-   "label": {
-    "text": "Basalto y Piedra Negra",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 120"
-   }
-  },
-  {
-   "label": {
-    "text": "Minería de Hielo",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 121"
-   }
-  },
-  {
-   "label": {
-    "text": "Excavación de Tierra",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 122"
-   }
-  },
-  {
-   "label": {
-    "text": "Excavación de Arena",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 123"
-   }
-  },
-  {
-   "label": {
-    "text": "Excavación de Grava",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 124"
-   }
-  },
-  {
-   "label": {
-    "text": "Excavación de Arcilla",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 125"
-   }
-  },
-  {
-   "label": {
-    "text": "Amatista Recolectada",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 126"
-   }
-  },
-  {
-   "label": {
-    "text": "Piedra Luminosa",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 127"
-   }
-  },
-  {
-   "label": {
-    "text": "Sculk Destruido",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 128"
-   }
-  },
-  {
-   "label": {
-    "text": "Spawners Destruidos",
-    "color": "gray"
-   },
-   "tooltip": {
-    "text": "Minería · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 129"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala Total",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 130"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Roble",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 131"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Abeto",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 132"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Abedul",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 133"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Jungla",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 134"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Acacia",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 135"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Roble Oscuro",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 136"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Mangle",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 137"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Cerezo",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 138"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Roble Pálido",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 139"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Tallo Carmesí",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 140"
-   }
-  },
-  {
-   "label": {
-    "text": "Tala de Tallo Distorsionado",
-    "color": "#C8925A"
-   },
-   "tooltip": {
-    "text": "Tala · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 141"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha Total",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 142"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha: Trigo",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 143"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha: Zanahorias",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 144"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha: Papas",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 145"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha: Remolachas",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 146"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha: Sandías",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 147"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha: Calabazas",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 148"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha: Caña de Azúcar",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 149"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha: Verrugas del Nether",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 150"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha: Cacao",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 151"
-   }
-  },
-  {
-   "label": {
-    "text": "Cosecha: Bambú",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 152"
-   }
-  },
-  {
-   "label": {
-    "text": "Animales Criados",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 153"
-   }
-  },
-  {
-   "label": {
-    "text": "Peces Pescados",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 154"
-   }
-  },
-  {
-   "label": {
-    "text": "Polvo de Hueso Usado",
-    "color": "green"
-   },
-   "tooltip": {
-    "text": "Agricultura · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 155"
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
    }
   },
   {
@@ -919,6 +323,48 @@
    "action": {
     "type": "minecraft:run_command",
     "command": "trigger statscraft set 162"
+   }
+  },
+  {
+   "label": {
+    "text": "Dragones Derrotados",
+    "color": "red"
+   },
+   "tooltip": {
+    "text": "Combate · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 183"
+   }
+  },
+  {
+   "label": {
+    "text": "Withers Derrotados",
+    "color": "red"
+   },
+   "tooltip": {
+    "text": "Combate · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 182"
+   }
+  },
+  {
+   "label": {
+    "text": "Wardens Asesinados",
+    "color": "red"
+   },
+   "tooltip": {
+    "text": "Combate · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 181"
    }
   },
   {
@@ -1175,48 +621,6 @@
   },
   {
    "label": {
-    "text": "Wardens Asesinados",
-    "color": "red"
-   },
-   "tooltip": {
-    "text": "Combate · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 181"
-   }
-  },
-  {
-   "label": {
-    "text": "Withers Derrotados",
-    "color": "red"
-   },
-   "tooltip": {
-    "text": "Combate · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 182"
-   }
-  },
-  {
-   "label": {
-    "text": "Dragones Derrotados",
-    "color": "red"
-   },
-   "tooltip": {
-    "text": "Combate · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 183"
-   }
-  },
-  {
-   "label": {
     "text": "Gólems de Hierro Asesinados",
     "color": "red"
    },
@@ -1259,6 +663,810 @@
   },
   {
    "label": {
+    "text": ""
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": ""
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "aqua"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "─ MENAS ─",
+    "color": "aqua",
+    "bold": true
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "aqua"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "Menas Totales",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 102"
+   }
+  },
+  {
+   "label": {
+    "text": "Menas de Carbón",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 103"
+   }
+  },
+  {
+   "label": {
+    "text": "Menas de Hierro",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 104"
+   }
+  },
+  {
+   "label": {
+    "text": "Menas de Cobre",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 105"
+   }
+  },
+  {
+   "label": {
+    "text": "Menas de Oro",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 106"
+   }
+  },
+  {
+   "label": {
+    "text": "Menas de Redstone",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 107"
+   }
+  },
+  {
+   "label": {
+    "text": "Menas de Lapislázuli",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 108"
+   }
+  },
+  {
+   "label": {
+    "text": "Menas de Diamante",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 109"
+   }
+  },
+  {
+   "label": {
+    "text": "Menas de Esmeralda",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 110"
+   }
+  },
+  {
+   "label": {
+    "text": "Cuarzo del Nether",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 111"
+   }
+  },
+  {
+   "label": {
+    "text": "Escombros Ancestrales",
+    "color": "aqua"
+   },
+   "tooltip": {
+    "text": "Menas · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 112"
+   }
+  },
+  {
+   "label": {
+    "text": ""
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "─ MINERÍA ─",
+    "color": "gray",
+    "bold": true
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "Minería de Piedra",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 113"
+   }
+  },
+  {
+   "label": {
+    "text": "Minería de Pizarra",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 114"
+   }
+  },
+  {
+   "label": {
+    "text": "Granito/Diorita/Andesita",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 115"
+   }
+  },
+  {
+   "label": {
+    "text": "Minería de Toba",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 116"
+   }
+  },
+  {
+   "label": {
+    "text": "Minería de Netherrack",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 117"
+   }
+  },
+  {
+   "label": {
+    "text": "Minería de Piedra del End",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 118"
+   }
+  },
+  {
+   "label": {
+    "text": "Minería de Obsidiana",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 119"
+   }
+  },
+  {
+   "label": {
+    "text": "Basalto y Piedra Negra",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 120"
+   }
+  },
+  {
+   "label": {
+    "text": "Minería de Hielo",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 121"
+   }
+  },
+  {
+   "label": {
+    "text": "Excavación de Tierra",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 122"
+   }
+  },
+  {
+   "label": {
+    "text": "Excavación de Arena",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 123"
+   }
+  },
+  {
+   "label": {
+    "text": "Excavación de Grava",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 124"
+   }
+  },
+  {
+   "label": {
+    "text": "Excavación de Arcilla",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 125"
+   }
+  },
+  {
+   "label": {
+    "text": "Amatista Recolectada",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 126"
+   }
+  },
+  {
+   "label": {
+    "text": "Piedra Luminosa",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 127"
+   }
+  },
+  {
+   "label": {
+    "text": "Sculk Destruido",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 128"
+   }
+  },
+  {
+   "label": {
+    "text": "Spawners Destruidos",
+    "color": "gray"
+   },
+   "tooltip": {
+    "text": "Minería · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 129"
+   }
+  },
+  {
+   "label": {
+    "text": ""
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "yellow"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "─ MOVIMIENTO ─",
+    "color": "yellow",
+    "bold": true
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "yellow"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "Distancia Total",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 195"
+   }
+  },
+  {
+   "label": {
+    "text": "Corriendo",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 197"
+   }
+  },
+  {
+   "label": {
+    "text": "Caminando",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 196"
+   }
+  },
+  {
+   "label": {
+    "text": "Con Élitros",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 204"
+   }
+  },
+  {
+   "label": {
+    "text": "Saltos",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 212"
+   }
+  },
+  {
+   "label": {
+    "text": "Nadando",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 199"
+   }
+  },
+  {
+   "label": {
+    "text": "En Bote",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 206"
+   }
+  },
+  {
+   "label": {
+    "text": "A Caballo",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 208"
+   }
+  },
+  {
+   "label": {
+    "text": "En Vagoneta",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 207"
+   }
+  },
+  {
+   "label": {
+    "text": "Agachado",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 198"
+   }
+  },
+  {
+   "label": {
+    "text": "Sobre el Agua",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 200"
+   }
+  },
+  {
+   "label": {
+    "text": "Bajo el Agua",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 201"
+   }
+  },
+  {
+   "label": {
+    "text": "Escalando",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 202"
+   }
+  },
+  {
+   "label": {
+    "text": "Cayendo",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 203"
+   }
+  },
+  {
+   "label": {
+    "text": "En Cerdo",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 209"
+   }
+  },
+  {
+   "label": {
+    "text": "En Strider",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 210"
+   }
+  },
+  {
+   "label": {
+    "text": "En Ghast Feliz",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 211"
+   }
+  },
+  {
+   "label": {
+    "text": "Volando (Creativo)",
+    "color": "yellow"
+   },
+   "tooltip": {
+    "text": "Movimiento · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 205"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "dark_red"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "─ MUERTES ─",
+    "color": "dark_red",
+    "bold": true
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "dark_red"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
     "text": "Muertes",
     "color": "dark_red"
    },
@@ -1283,6 +1491,20 @@
    "action": {
     "type": "minecraft:run_command",
     "command": "trigger statscraft set 188"
+   }
+  },
+  {
+   "label": {
+    "text": "Muertes por Jugadores",
+    "color": "dark_red"
+   },
+   "tooltip": {
+    "text": "Muertes · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 194"
    }
   },
   {
@@ -1357,268 +1579,42 @@
   },
   {
    "label": {
-    "text": "Muertes por Jugadores",
-    "color": "dark_red"
-   },
-   "tooltip": {
-    "text": "Muertes · ver ranking",
-    "color": "gray"
+    "text": ""
    },
    "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 194"
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
    }
   },
   {
    "label": {
-    "text": "Distancia Total",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
+    "text": "────────────",
+    "color": "light_purple"
    },
    "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 195"
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
    }
   },
   {
    "label": {
-    "text": "Caminando",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
+    "text": "─ TIEMPO ─",
+    "color": "light_purple",
+    "bold": true
    },
    "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 196"
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
    }
   },
   {
    "label": {
-    "text": "Corriendo",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
+    "text": "────────────",
+    "color": "light_purple"
    },
    "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 197"
-   }
-  },
-  {
-   "label": {
-    "text": "Agachado",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 198"
-   }
-  },
-  {
-   "label": {
-    "text": "Nadando",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 199"
-   }
-  },
-  {
-   "label": {
-    "text": "Sobre el Agua",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 200"
-   }
-  },
-  {
-   "label": {
-    "text": "Bajo el Agua",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 201"
-   }
-  },
-  {
-   "label": {
-    "text": "Escalando",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 202"
-   }
-  },
-  {
-   "label": {
-    "text": "Cayendo",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 203"
-   }
-  },
-  {
-   "label": {
-    "text": "Con Élitros",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 204"
-   }
-  },
-  {
-   "label": {
-    "text": "Volando (Creativo)",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 205"
-   }
-  },
-  {
-   "label": {
-    "text": "En Bote",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 206"
-   }
-  },
-  {
-   "label": {
-    "text": "En Vagoneta",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 207"
-   }
-  },
-  {
-   "label": {
-    "text": "A Caballo",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 208"
-   }
-  },
-  {
-   "label": {
-    "text": "En Cerdo",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 209"
-   }
-  },
-  {
-   "label": {
-    "text": "En Strider",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 210"
-   }
-  },
-  {
-   "label": {
-    "text": "En Ghast Feliz",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 211"
-   }
-  },
-  {
-   "label": {
-    "text": "Saltos",
-    "color": "yellow"
-   },
-   "tooltip": {
-    "text": "Movimiento · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 212"
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
    }
   },
   {
@@ -1651,20 +1647,6 @@
   },
   {
    "label": {
-    "text": "Tiempo Agachado",
-    "color": "light_purple"
-   },
-   "tooltip": {
-    "text": "Tiempo · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 215"
-   }
-  },
-  {
-   "label": {
     "text": "Veces que Dormiste",
     "color": "light_purple"
    },
@@ -1679,6 +1661,20 @@
   },
   {
    "label": {
+    "text": "Tiempo Agachado",
+    "color": "light_purple"
+   },
+   "tooltip": {
+    "text": "Tiempo · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 215"
+   }
+  },
+  {
+   "label": {
     "text": "Desconexiones",
     "color": "light_purple"
    },
@@ -1689,6 +1685,675 @@
    "action": {
     "type": "minecraft:run_command",
     "command": "trigger statscraft set 217"
+   }
+  },
+  {
+   "label": {
+    "text": ""
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "#C8925A"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "─ TALA ─",
+    "color": "#C8925A",
+    "bold": true
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "#C8925A"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala Total",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 130"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Roble",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 131"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Abeto",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 132"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Abedul",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 133"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Jungla",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 134"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Acacia",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 135"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Roble Oscuro",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 136"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Mangle",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 137"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Cerezo",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 138"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Roble Pálido",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 139"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Tallo Carmesí",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 140"
+   }
+  },
+  {
+   "label": {
+    "text": "Tala de Tallo Distorsionado",
+    "color": "#C8925A"
+   },
+   "tooltip": {
+    "text": "Tala · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 141"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "green"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "─ AGRICULTURA ─",
+    "color": "green",
+    "bold": true
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "green"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha Total",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 142"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha: Trigo",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 143"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha: Zanahorias",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 144"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha: Papas",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 145"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha: Remolachas",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 146"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha: Sandías",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 147"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha: Calabazas",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 148"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha: Caña de Azúcar",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 149"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha: Verrugas del Nether",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 150"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha: Cacao",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 151"
+   }
+  },
+  {
+   "label": {
+    "text": "Cosecha: Bambú",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 152"
+   }
+  },
+  {
+   "label": {
+    "text": "Animales Criados",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 153"
+   }
+  },
+  {
+   "label": {
+    "text": "Peces Pescados",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 154"
+   }
+  },
+  {
+   "label": {
+    "text": "Polvo de Hueso Usado",
+    "color": "green"
+   },
+   "tooltip": {
+    "text": "Agricultura · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 155"
+   }
+  },
+  {
+   "label": {
+    "text": ""
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "#7FD4FF"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "─ OBJETOS ─",
+    "color": "#7FD4FF",
+    "bold": true
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "#7FD4FF"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "Tótems Usados",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 236"
+   }
+  },
+  {
+   "label": {
+    "text": "Manzanas Doradas Comidas",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 239"
+   }
+  },
+  {
+   "label": {
+    "text": "Perlas de Ender Lanzadas",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 237"
+   }
+  },
+  {
+   "label": {
+    "text": "Cohetes Usados",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 238"
+   }
+  },
+  {
+   "label": {
+    "text": "TNT Colocada",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 242"
+   }
+  },
+  {
+   "label": {
+    "text": "Zanahorias Doradas Comidas",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 240"
+   }
+  },
+  {
+   "label": {
+    "text": "Antorchas Colocadas",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 241"
+   }
+  },
+  {
+   "label": {
+    "text": "Rieles Colocados",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 243"
+   }
+  },
+  {
+   "label": {
+    "text": "Disparos con Arco",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 244"
+   }
+  },
+  {
+   "label": {
+    "text": "Tridentes Lanzados",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 245"
+   }
+  },
+  {
+   "label": {
+    "text": "Picos Rotos",
+    "color": "#7FD4FF"
+   },
+   "tooltip": {
+    "text": "Objetos · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 246"
+   }
+  },
+  {
+   "label": {
+    "text": ""
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "gold"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "─ SOCIAL ─",
+    "color": "gold",
+    "bold": true
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
+   }
+  },
+  {
+   "label": {
+    "text": "────────────",
+    "color": "gold"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "statscraft:menu"
    }
   },
   {
@@ -1721,20 +2386,6 @@
   },
   {
    "label": {
-    "text": "Charlas con Aldeanos",
-    "color": "gold"
-   },
-   "tooltip": {
-    "text": "Social · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 220"
-   }
-  },
-  {
-   "label": {
     "text": "Objetos Encantados",
     "color": "gold"
    },
@@ -1759,6 +2410,20 @@
    "action": {
     "type": "minecraft:run_command",
     "command": "trigger statscraft set 222"
+   }
+  },
+  {
+   "label": {
+    "text": "Charlas con Aldeanos",
+    "color": "gold"
+   },
+   "tooltip": {
+    "text": "Social · ver ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 220"
    }
   },
   {
@@ -1941,160 +2606,6 @@
    "action": {
     "type": "minecraft:run_command",
     "command": "trigger statscraft set 235"
-   }
-  },
-  {
-   "label": {
-    "text": "Tótems Usados",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 236"
-   }
-  },
-  {
-   "label": {
-    "text": "Perlas de Ender Lanzadas",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 237"
-   }
-  },
-  {
-   "label": {
-    "text": "Cohetes Usados",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 238"
-   }
-  },
-  {
-   "label": {
-    "text": "Manzanas Doradas Comidas",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 239"
-   }
-  },
-  {
-   "label": {
-    "text": "Zanahorias Doradas Comidas",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 240"
-   }
-  },
-  {
-   "label": {
-    "text": "Antorchas Colocadas",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 241"
-   }
-  },
-  {
-   "label": {
-    "text": "TNT Colocada",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 242"
-   }
-  },
-  {
-   "label": {
-    "text": "Rieles Colocados",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 243"
-   }
-  },
-  {
-   "label": {
-    "text": "Disparos con Arco",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 244"
-   }
-  },
-  {
-   "label": {
-    "text": "Tridentes Lanzados",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 245"
-   }
-  },
-  {
-   "label": {
-    "text": "Picos Rotos",
-    "color": "#7FD4FF"
-   },
-   "tooltip": {
-    "text": "Objetos · ver ranking",
-    "color": "gray"
-   },
-   "action": {
-    "type": "minecraft:run_command",
-    "command": "trigger statscraft set 246"
    }
   }
  ]
