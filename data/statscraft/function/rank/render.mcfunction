@@ -10,6 +10,8 @@ data modify storage statscraft:tmp h.c set from storage statscraft:tmp stat.c
 execute store result score #total sc.calc run data get storage statscraft:tmp sorted
 execute store result storage statscraft:tmp h.k int 1 run scoreboard players get #total sc.calc
 function statscraft:rank/header with storage statscraft:tmp h
+# Hitos secretos: qué se pide, la meta en ??? y Volver a su lista
+execute if data storage statscraft:tmp stat.hito run function statscraft:hito/render
 
 execute if score #total sc.calc matches 0 run data modify storage statscraft:tmp ui.body append value {type:"minecraft:plain_message",contents:{text:"Nadie ha sumado puntos en esta estadística todavía.",color:"gray",italic:true}}
 

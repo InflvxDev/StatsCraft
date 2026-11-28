@@ -1,6 +1,7 @@
 # Interno: agrega una fila "N. [cabeza] Nombre ..... valor"
 # Valor con formato -> r.s
 function statscraft:fmt/run
+execute if data storage statscraft:tmp stat.hito run function statscraft:hito/suffix
 execute store result storage statscraft:tmp r.p int 1 run scoreboard players get #rank sc.calc
 # Relleno con puntos para que todas las filas midan parecido (y queden alineadas)
 execute store result score #len sc.calc run data get storage statscraft:tmp r.n

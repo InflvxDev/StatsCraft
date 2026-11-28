@@ -1,0 +1,2 @@
+# Interno: Secret-Milestones está, pero el admin no activó ninguna estadística
+dialog show @s {type:"minecraft:notice",title:{text:"Hitos Secretos",color:"#FF5555",bold:true},body:{type:"minecraft:plain_message",width:300,contents:[{text:"Todavía no hay hitos revelados.\n\n",color:"white"},{text:"Cuando el admin active uno, aquí vas a ver cuánto llevas y el ranking.",color:"gray"}]},pause:false,action:{label:"Volver",action:{type:"minecraft:show_dialog",dialog:"statscraft:menu"}}}

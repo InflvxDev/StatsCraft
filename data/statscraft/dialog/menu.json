@@ -41,6 +41,20 @@
  "actions": [
   {
    "label": {
+    "text": "★ Hitos Secretos",
+    "color": "#FF5555"
+   },
+   "tooltip": {
+    "text": "Los hitos secretos que reveló el admin: cuánto llevas y el ranking",
+    "color": "gray"
+   },
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger statscraft set 2"
+   }
+  },
+  {
+   "label": {
     "text": "Logros Conseguidos",
     "color": "#FFE066"
    },

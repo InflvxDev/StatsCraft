@@ -319,7 +319,11 @@ menu = {
     # Si se cerrara, se volvería al menú de pausa y en un solo jugador el juego
     # se pausa: el /trigger no se procesa hasta que quitas la pausa.
     "after_action": "wait_for_response",
-    "actions": [d["b"] for d in db],
+    # Primer botón: los hitos secretos de Secret-Milestones. Sin ese datapack avisa que falta (error de admin).
+    "actions": [{"label": {"text": "★ Hitos Secretos", "color": "#FF5555"},
+                 "tooltip": {"text": "Los hitos secretos que reveló el admin: cuánto llevas y el ranking", "color": "gray"},
+                 "action": {"type": "minecraft:run_command", "command": "trigger statscraft set 2"}}]
+               + [d["b"] for d in db],
     # Sin botón "Cerrar": con wait_for_response ese botón deja al cliente unos
     # segundos en "esperando respuesta". Esc cierra directo, sin esperar.
 }
