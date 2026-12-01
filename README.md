@@ -11,6 +11,7 @@ Rankings de estadísticas para SMP (Minecraft 26.4). Funciona para **todos los j
 El primer botón del menú, **★ Hitos Secretos**, muestra los hitos de [Secret-Milestones](../Secret-Milestones) que el admin activó desde su panel (**Activar estadística**).
 
 - Cada hito sale como **Hito Secreto #N**, sin el nombre de la recompensa. Se ve qué pide y cuánto lleva cada jugador, pero la meta sale como **???**. Al llegar a la meta sale **✔ Completado**.
+- Cuando alguien completa un hito, su meta **se revela para todos** (en dorado, y en cada parte: `12345 / 1000000`). Secret-Milestones avisa en el chat sin decir quién fue.
 - Si pide varias cosas (por ejemplo deepslate, tuff y cada mena), primero se ve una lista con lo que llevas en cada una, y cada una tiene su ranking.
 - **Si falta Secret-Milestones:** las demás estadísticas funcionan normal, y el botón muestra un *error de admin* avisando que falta ese datapack. Si está pero no hay ninguno activo, dice que todavía no hay hitos revelados.
 

@@ -1,6 +1,10 @@
 # Interno: botón de la parte hp[0] (lo que lleva @s en hm[0]) y sigue (recursivo)
 data modify storage statscraft:tmp stat set value {f:"n"}
 data modify storage statscraft:tmp stat.f set from storage statscraft:tmp hp[0].f
+# Meta revelada de esta parte -> tmp hg (si alguien ya completó el hito)
+data remove storage statscraft:tmp hg
+execute if data storage statscraft:tmp h.reveal store result score #hgoal sc.calc run data get storage statscraft:tmp hp[0].g
+execute if data storage statscraft:tmp h.reveal run function statscraft:hito/goal
 scoreboard players set #v sc.calc 0
 execute store result score #v sc.calc run data get storage statscraft:tmp hm[0].v
 data modify storage statscraft:tmp r set value {d:0b}

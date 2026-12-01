@@ -19,6 +19,9 @@ execute if score #hk sc.calc matches 1 run data modify storage statscraft:tmp hb
 data modify storage statscraft:tmp stat set value {n:"",col:"#FF7A7A",c:"",f:"n",cmd:"",hito:1b,back:"",need:""}
 function statscraft:hito/rank_stat with storage statscraft:tmp hb
 data modify storage statscraft:tmp stat.need set from storage statscraft:tmp h.need
+# Meta revelada (alguien ya completó el hito: h.reveal) -> tmp hg; si no, sigue en ???
+data remove storage statscraft:tmp hg
+execute if data storage statscraft:tmp h.reveal run function statscraft:hito/goal
 
 # Nombre de quien mira (para resaltarlo)
 data modify storage statscraft:tmp me set value ""
