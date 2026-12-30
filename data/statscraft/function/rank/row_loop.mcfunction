@@ -4,6 +4,7 @@ data modify storage statscraft:tmp r set value {}
 data modify storage statscraft:tmp r.n set from storage statscraft:tmp sorted[0].n
 # Solo en los hitos: llegó a la meta
 data modify storage statscraft:tmp r.d set from storage statscraft:tmp sorted[0].d
+data modify storage statscraft:tmp r.id set from storage statscraft:tmp sorted[0].id
 execute store result score #v sc.calc run data get storage statscraft:tmp sorted[0].v
 # Puesto compartido en empates (1, 1, 1, 4...): solo cambia cuando cambia el valor
 execute unless score #v sc.calc = #prev sc.calc run scoreboard players operation #rank sc.calc = #pos sc.calc

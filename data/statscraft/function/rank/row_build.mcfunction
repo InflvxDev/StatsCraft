@@ -12,4 +12,6 @@ execute if score #rank sc.calc matches 3 run data modify storage statscraft:tmp 
 execute if data storage statscraft:tmp r{d:1b} run data modify storage statscraft:tmp line.contents.extra[4].color set value "green"
 # Quien mira sale en celeste
 execute if score #diff sc.calc matches 0 run data modify storage statscraft:tmp line.contents.extra[2].color set value "aqua"
+# Hitos con la meta revelada: al pasar el mouse, lo que le falta a ese jugador
+execute if data storage statscraft:tmp r.id run function statscraft:hito/row_missing
 data modify storage statscraft:tmp ui.body append from storage statscraft:tmp line
