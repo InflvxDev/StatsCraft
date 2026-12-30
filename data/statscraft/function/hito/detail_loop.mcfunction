@@ -18,6 +18,8 @@ function statscraft:hito/detail_button with storage statscraft:tmp hb
 data modify storage statscraft:tmp ui.actions[-1].label.extra[0].text set from storage statscraft:tmp hp[0].n
 data modify storage statscraft:tmp ui.actions[-1].label.extra[2].text set from storage statscraft:tmp r.s
 execute if data storage statscraft:tmp r{d:1b} run data modify storage statscraft:tmp ui.actions[-1].label.extra[2].color set value "green"
+# Lo que le falta a @s (solo si la meta ya se reveló y la parte tiene lista): al pasar el mouse
+execute if data storage statscraft:tmp hm[0].miss[0] run function statscraft:hito/missing_tip with storage statscraft:tmp hm[0]
 data remove storage statscraft:tmp hp[0]
 data remove storage statscraft:tmp hm[0]
 execute if data storage statscraft:tmp hp[0] run function statscraft:hito/detail_loop
