@@ -13,6 +13,7 @@ El primer botón del menú, **★ Hitos Secretos**, muestra los hitos de [Secret
 - Cada hito sale como **Hito Secreto #N**, sin el nombre de la recompensa. Se ve qué pide y cuánto lleva cada jugador, pero la meta sale como **???**. Al llegar a la meta sale **✔ Completado**.
 - Cuando alguien completa un hito, su meta **se revela para todos** (en dorado, y en cada parte: `12345 / 1000000`). Secret-Milestones avisa en el chat sin decir quién fue.
 - En el hito de exploración, con la meta revelada, al pasar el mouse por cada contador se ve **la lista de biomas o estructuras que te faltan** (hasta 30, y *y N más*). En su ranking, al pasar el mouse por la fila de un jugador se ve lo que le falta a él.
+- En el hito del arco y en el de las muertes, esa lista (**mobs** o **formas de morir** que faltan) se ve siempre en el ranking, aunque la meta siga en **???**.
 - Si pide varias cosas (por ejemplo deepslate, tuff y cada mena), primero se ve una lista con lo que llevas en cada una, y cada una tiene su ranking.
 - **Si falta Secret-Milestones:** las demás estadísticas funcionan normal, y el botón muestra un *error de admin* avisando que falta ese datapack. Si está pero no hay ninguno activo, dice que todavía no hay hitos revelados.
 
